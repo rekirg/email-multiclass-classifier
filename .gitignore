@@ -1,0 +1,16 @@
+#Entorno virtual y caché de Python
+.venv/
+__pychache__/
+*.pyc
+
+#Notebooks y sistema macOS
+.ipynb_checkpoints/
+.DS_Store
+
+#Archivos pesados (datos y modelos entrenados)
+dat/
+models/
+*.csv
+*.parquet
+*.safetensors
+*.bin
