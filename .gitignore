@@ -1,13 +1,13 @@
-#Entorno virtual y caché de Python
+# Entorno virtual y caché de Python
 .venv/
-__pychache__/
+__pycache__/
 *.pyc
 
-#Notebooks y sistema macOS
+# Notebooks y sistema macOS
 .ipynb_checkpoints/
 .DS_Store
 
-#Archivos pesados (datos y modelos entrenados)
+# Archivos pesados (datos y modelos entrenados)
 data/
 models/
 *.csv
