@@ -8,7 +8,7 @@ __pychache__/
 .DS_Store
 
 #Archivos pesados (datos y modelos entrenados)
-dat/
+data/
 models/
 *.csv
 *.parquet
